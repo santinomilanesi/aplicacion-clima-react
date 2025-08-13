@@ -3,7 +3,7 @@ import { useState } from "react"
 export const WheaterApp = () => {
 
     const urlBase = 'https://api.openweathermap.org/data/2.5/weather'
-    const API_KEY = '4e297926c88eab10d7069a0a6dde6813'
+    const API_KEY = ''
 
     const [ciudad, setCiudad] = useState('')
     const [dataClima, setDataClima] = useState(null)
